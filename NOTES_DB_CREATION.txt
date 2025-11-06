@@ -1,0 +1,1 @@
+To create oasis_reservas.db run: python tools/setup_db.py after installing requirements on your machine.
